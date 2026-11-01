@@ -4,6 +4,7 @@
 站点内的 blog 包括中长篇的文章和短篇的随想。
 
 ## 已发布的 blog
+- [做了一年开源 AI 工作站，我们开始讨论给 AI「裁员」](https://imwangfu.com/2026/11/halo-one-year.html)
 - [深入浅出AI Agent 原理](https://imwangfu.com/2026/08/ai-agent-brain-principles.html)
 - [已成红海，市面上的 AI Agent 桌面有何区别？](https://imwangfu.com/2026/08/agent-desktop-compare.html)
 - [如何用 AI Agent 数字劳动力替代你的日常工作](https://imwangfu.com/2026/05/ai-digital-employee-overview.html)
