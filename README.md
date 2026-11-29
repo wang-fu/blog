@@ -4,6 +4,7 @@
 站点内的 blog 包括中长篇的文章和短篇的随想。
 
 ## 已发布的 blog
+- [Halo AI 工作站夺冠｜清华、CCF 联合发起的 AIOps 挑战赛，532 支队伍中拿下冠军](https://imwangfu.com/2026/11/halo-aiops-champion.html)
 - [做了一年开源 AI 工作站，我们开始讨论给 AI「裁员」](https://imwangfu.com/2026/11/halo-one-year.html)
 - [深入浅出AI Agent 原理](https://imwangfu.com/2026/08/ai-agent-brain-principles.html)
 - [已成红海，市面上的 AI Agent 桌面有何区别？](https://imwangfu.com/2026/08/agent-desktop-compare.html)
