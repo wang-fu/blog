@@ -1,5 +1,5 @@
 ---
-title: "Halo AI 工作站夺冠｜清华、CCF 联合发起的 AIOps 挑战赛，532 支队伍中拿下冠军"
+title: "Halo AI 工作站｜2026 CCF国际AIOps挑战赛冠军"
 date: 2026-11-29 16:59:00
 type: post
 blog: true
