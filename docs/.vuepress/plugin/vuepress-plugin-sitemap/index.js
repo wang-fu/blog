@@ -70,9 +70,13 @@ module.exports = (options, context) => {
           exclude.push(page.path)
         }
 
-        const lastmodISO = page.lastUpdated
-          ? dateFormatter(page.lastUpdated)
-          : undefined
+        // CI 是浅克隆，page.lastUpdated 全是构建时间，会让每篇文章都显示“刚更新”，
+        // 搜索引擎会因此忽略 lastmod。改用 frontmatter 的 updated / date。
+        const lastmodSource = page.frontmatter.updated || page.frontmatter.date
+        const lastmodTime = lastmodSource ? new Date(lastmodSource).getTime() : NaN
+        const lastmodISO = Number.isNaN(lastmodTime)
+          ? undefined
+          : dateFormatter(lastmodTime)
 
         const { normalizedPath } = stripLocalePrefix(page.path, localeKeys)
         const relatedLocales = localesByNormalizedPagePath.get(normalizedPath)

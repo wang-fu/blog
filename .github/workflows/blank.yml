@@ -54,6 +54,8 @@ jobs:
           cd ..
 
       - name: build
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
         run: npm run dist
 
 
