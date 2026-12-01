@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>混沌随想</title>
+  <subtitle>独立思考的软件工程师，专注于 web 前端技术和通用软件架构、代码整洁、研发效能</subtitle>
+  <link href="https://imwangfu.com/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://imwangfu.com" rel="alternate" type="text/html" />
+  <id>https://imwangfu.com/</id>
+  <updated>2026-12-01T16:12:23.969Z</updated>
+  <author>
+    <name>混沌随想</name>
+    <email>imwangfu@gmail.com</email>
+  </author>
+  <entry>
+    <title>Halo AI 工作站｜2026 CCF国际AIOps挑战赛冠军</title>
+    <link href="https://imwangfu.com/2026/11/halo-aiops-champion.html" />
+    <id>https://imwangfu.com/2026/11/halo-aiops-champion.html</id>
+    <published>2026-11-29T16:59:00.000Z</published>
+    <updated>2026-11-29T16:59:00.000Z</updated>
+    <summary>Halo AI 工作站团队以「多 Agent 竞争式自进化故障诊断方案」参加 2026 CCF AIOps 挑战赛，从 532 支队伍中夺得冠军。本文记录赛题背景、技术方案，以及把「研究」本身交给 AI 的这次尝试。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>做了一年开源 AI 工作站，我们开始讨论给 AI「裁员」</title>
+    <link href="https://imwangfu.com/2026/11/halo-one-year.html" />
+    <id>https://imwangfu.com/2026/11/halo-one-year.html</id>
+    <published>2026-11-02T00:00:00.000Z</published>
+    <updated>2026-11-02T00:00:00.000Z</updated>
+    <summary>凌晨，发布助理把结果交给大管家；早上，正式版等我确认。Halo 一周年，写写两个 AI 背后的协作、技术，以及从质疑到支持的社区经历。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>跨设备 AI 组队干活：Halo 开源去中心化 Agent 团队</title>
+    <link href="https://imwangfu.com/2026/10/raft-distributed-ai-team.html" />
+    <id>https://imwangfu.com/2026/10/raft-distributed-ai-team.html</id>
+    <published>2026-10-18T22:49:02.000Z</published>
+    <updated>2026-10-18T22:49:02.000Z</updated>
+    <summary>Halo 3.0 的去中心化数字人团队：成员分布在不同电脑上协作，没有中心服务器，团队状态借鉴 Raft 共识算法；底层 Agent 引擎可插拔，支持 Claude Code、Codex 等，MIT 开源。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>深入浅出AI Agent 原理</title>
+    <link href="https://imwangfu.com/2026/08/ai-agent-brain-principles.html" />
+    <id>https://imwangfu.com/2026/08/ai-agent-brain-principles.html</id>
+    <published>2026-08-18T01:30:00.000Z</published>
+    <updated>2026-08-18T01:30:00.000Z</updated>
+    <summary>AI Agent 的大脑如何工程化：从 50 行最小循环到生产级引擎——上下文压缩与取舍、工具返回值设计、Hook 拦截、子 Agent 派发、前缀缓存的设计决策。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>已成红海，市面上的 AI Agent 桌面有何区别？</title>
+    <link href="https://imwangfu.com/2026/08/agent-desktop-compare.html" />
+    <id>https://imwangfu.com/2026/08/agent-desktop-compare.html</id>
+    <published>2026-08-01T19:42:09.000Z</published>
+    <updated>2026-08-01T19:42:09.000Z</updated>
+    <summary>从 Hacker News 上那条&quot;中国团队在抄 Claude 桌面&quot;的高赞评论说起，用时间线和产品维度对比 Halo、Cowork、OpenClaw、WorkBuddy 四款 Agent 桌面，以及 Halo 在 AI 浏览器、AI 终端、AI 数字人上的设计思路和现阶段短板。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>如何用 AI Agent 数字劳动力替代你的日常工作</title>
+    <link href="https://imwangfu.com/2026/05/ai-digital-employee-overview.html" />
+    <id>https://imwangfu.com/2026/05/ai-digital-employee-overview.html</id>
+    <published>2026-05-28T20:45:55.000Z</published>
+    <updated>2026-05-28T20:45:55.000Z</updated>
+    <summary>全书第一章，建立坐标系：AI 数字员工与聊天机器人、自动化脚本的本质差别在哪，为什么「判断归 AI，执行归脚本」是贯穿全书的设计原则。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>大型 AI Agent 桌面应用架构设计</title>
+    <link href="https://imwangfu.com/2026/05/three-platform-architecture.html" />
+    <id>https://imwangfu.com/2026/05/three-platform-architecture.html</id>
+    <published>2026-05-25T23:20:48.000Z</published>
+    <updated>2026-05-25T23:20:48.000Z</updated>
+    <summary>维护三套平台代码，成本不是三倍而是乘法。本章讲用运行时 Adapter 模式，让一份代码同时支撑桌面、移动和 Web 三端。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>开源一本AI Agent 实战书，全程 AI 撰写，人类把关</title>
+    <link href="https://imwangfu.com/2026/05/opensource-ai-agent-book.html" />
+    <id>https://imwangfu.com/2026/05/opensource-ai-agent-book.html</id>
+    <published>2026-05-24T17:53:00.000Z</published>
+    <updated>2026-05-24T17:53:00.000Z</updated>
+    <summary>开源一本AI Agent 实战书，全程 AI 撰写，人类把关</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>Claude 可能在用什么策略封你号</title>
+    <link href="https://imwangfu.com/2026/05/claude-ban-strategy.html" />
+    <id>https://imwangfu.com/2026/05/claude-ban-strategy.html</id>
+    <published>2026-05-05T12:00:00.000Z</published>
+    <updated>2026-05-05T12:00:00.000Z</updated>
+    <summary>从一次亲身封号经历出发，基于 Claude Code 源码分析和行业反欺诈实践，推测 Anthropic 封号的四层模型——特征工程、LLM 分类器、长期行为画像、人工审核，以及正经用户的防封号指南。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>给 7x24 运行的 AI Agent 设计记忆系统</title>
+    <link href="https://imwangfu.com/2026/04/ai-agent-memory-system.html" />
+    <id>https://imwangfu.com/2026/04/ai-agent-memory-system.html</id>
+    <published>2026-04-02T20:29:00.000Z</published>
+    <updated>2026-04-02T20:29:00.000Z</updated>
+    <summary>从多分辨率分层、语义分区到LLM压缩，详解如何让Agent跨会话积累经验并持续进化</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>它在群里收到投诉，独自修了 bug，发布了版本，全程没叫我</title>
+    <link href="https://imwangfu.com/2026/03/halo-e2e-auto-delivery.html" />
+    <id>https://imwangfu.com/2026/03/halo-e2e-auto-delivery.html</id>
+    <published>2026-03-29T20:00:00.000Z</published>
+    <updated>2026-03-29T20:00:00.000Z</updated>
+    <summary>Halo数字人从微信群收到bug反馈到全平台自动发版，全程零人工干预</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>你还在养虾，别人早已认领了AI 数字员工，7×24 小时，开源免费。</title>
+    <link href="https://imwangfu.com/2026/03/halo-digital-employee.html" />
+    <id>https://imwangfu.com/2026/03/halo-digital-employee.html</id>
+    <published>2026-03-14T12:21:00.000Z</published>
+    <updated>2026-03-14T12:21:00.000Z</updated>
+    <summary>介绍Halo开源AI数字人平台：可视化Agent、远程控制、7x24数字员工，下载即用</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>腾讯抄袭了openclaw吗</title>
+    <link href="https://imwangfu.com/2026/03/tencent-openclaw.html" />
+    <id>https://imwangfu.com/2026/03/tencent-openclaw.html</id>
+    <published>2026-03-12T20:59:00.000Z</published>
+    <updated>2026-03-12T20:59:00.000Z</updated>
+    <summary>批评腾讯在AI领域的跟随策略，对比Halo如何独立实现可视化Agent与远程控制</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>病急乱投医，Manus被Meta收购的背后</title>
+    <link href="https://imwangfu.com/2026/03/manus-meta-acquisition.html" />
+    <id>https://imwangfu.com/2026/03/manus-meta-acquisition.html</id>
+    <published>2026-03-10T12:00:00.000Z</published>
+    <updated>2026-03-10T12:00:00.000Z</updated>
+    <summary>分析Manus本质是Claude API套壳加营销，Meta高价收购反映大厂AI焦虑与泡沫</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>Claude Code 有远程功能后，我被戴上了牛马枷锁</title>
+    <link href="https://imwangfu.com/2026/03/claude-code-remote-yoke.html" />
+    <id>https://imwangfu.com/2026/03/claude-code-remote-yoke.html</id>
+    <published>2026-03-07T12:00:00.000Z</published>
+    <updated>2026-03-07T12:00:00.000Z</updated>
+    <summary>Cursor涨价后自建Halo，实现手机远程操控Claude Code，却给自己套上7x24工作枷锁</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>Halo，首个开源的 Claude Code 全平台桌面</title>
+    <link href="https://imwangfu.com/2026/02/halo-claude-code-desktop.html" />
+    <id>https://imwangfu.com/2026/02/halo-claude-code-desktop.html</id>
+    <published>2026-02-20T12:00:00.000Z</published>
+    <updated>2026-02-20T12:00:00.000Z</updated>
+    <summary>Halo将Claude Code的Agent能力封装为开源可视化桌面端，支持远程访问与AI浏览器</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>过去一年我是如何100% AI生成几十万行代码</title>
+    <link href="https://imwangfu.com/2026/02/_100pct-ai-code.html" />
+    <id>https://imwangfu.com/2026/02/_100pct-ai-code.html</id>
+    <published>2026-02-17T08:40:00.000Z</published>
+    <updated>2026-02-17T08:40:00.000Z</updated>
+    <summary>一年内100%用AI生成数十万行代码的真实工作方法：需求澄清、架构指导与交叉审查</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>软件设计在 AI 编程时代还有用吗</title>
+    <link href="https://imwangfu.com/2025/09/software-design-in-ai.html" />
+    <id>https://imwangfu.com/2025/09/software-design-in-ai.html</id>
+    <published>2025-09-20T22:22:00.000Z</published>
+    <updated>2025-09-20T22:22:00.000Z</updated>
+    <summary>编程的未来，不是放弃软件设计和思考，而是更纯粹地聚焦于思考。</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>大模型的函数调用是你想象的这样吗</title>
+    <link href="https://imwangfu.com/2025/09/_7uskxb.html" />
+    <id>https://imwangfu.com/2025/09/_7uskxb.html</id>
+    <published>2025-09-17T22:27:00.000Z</published>
+    <updated>2025-09-17T22:27:00.000Z</updated>
+    <summary>对比原生与提示词函数调用的性能差异，实测XML格式在复杂任务中优于JSON</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+  <entry>
+    <title>AI Agent 驱动的通用全流程人机协作研发工作站</title>
+    <link href="https://imwangfu.com/2025/09/ai-agent-n1tsbh.html" />
+    <id>https://imwangfu.com/2025/09/ai-agent-n1tsbh.html</id>
+    <published>2025-09-03T09:21:00.000Z</published>
+    <updated>2025-09-03T09:21:00.000Z</updated>
+    <summary>2024年用开源模型离线部署的全流程AI Agent研发工作站实践分享</summary>
+    <author>
+      <name>混沌随想</name>
+      <email>imwangfu@gmail.com</email>
+    </author>
+  </entry>
+</feed>
