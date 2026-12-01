@@ -152,6 +152,8 @@ Halo 的数字人是另一个物种，它在 2026 年 2 月份上线。不是"�
 
 而且下一步已经在路上了：Halo 即将发布去中心化数字人团队——每个人电脑上的 AI 数字人都能加入同一个"虚拟办公室"，和你的团队成员协作。从个人的 AI，变成团队的 AI。
 
+后来，Halo AI 工作站队用多 Agent 协作做骨干网故障诊断，拿到了 2026 CCF 国际 AIOps 挑战赛冠军；这篇 [Halo AI 工作站队的 CCF AIOps 冠军方案](https://imwangfu.com/2026/11/halo-aiops-champion.html) 记录了完整过程。
+
 ![Halo 数字人团队](./agent-desktop-compare/digital-human-team.jpg)
 
 ---
