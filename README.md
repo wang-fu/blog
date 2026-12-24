@@ -4,6 +4,7 @@
 站点内的 blog 包括中长篇的文章和短篇的随想。
 
 ## 已发布的 blog
+- [从一个 AI 到数十个 AI，我用 Halo 开发 Halo 的这一年](https://imwangfu.com/2026/12/halo-2026.html)
 - [Halo AI 工作站｜2026 CCF国际AIOps挑战赛冠军](https://imwangfu.com/2026/11/halo-aiops-champion.html)
 - [做了一年开源 AI 工作站，我们开始讨论给 AI「裁员」](https://imwangfu.com/2026/11/halo-one-year.html)
 - [跨设备 AI 组队干活：Halo 开源去中心化 Agent 团队](https://imwangfu.com/2026/10/raft-distributed-ai-team.html)
