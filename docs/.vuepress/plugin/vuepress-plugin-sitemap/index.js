@@ -38,9 +38,9 @@ module.exports = (options, context) => {
 
       log('Generating sitemap...')
 
-      const { pages, locales, base } = context.getSiteData
-        ? context.getSiteData()
-        : context
+      const site = context.getSiteData ? context.getSiteData() : context
+      const { locales, base } = site
+      const pages = site.pages.concat(site.themeConfig.standalonePosts)
 
       const withBase = url => base.replace(/\/$/, '') + url
 

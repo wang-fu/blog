@@ -50,7 +50,8 @@ export default {
       }}
     </p>
     <p v-if="item.readingTime">Estimated time: {{ item.readingTime.text }}</p>
-    <router-link class="button blog-post__button" :to="item.path"
+    <a v-if="item.standalone" class="button blog-post__button" :href="item.path">阅读更多 ></a>
+    <router-link v-else class="button blog-post__button" :to="item.path"
       >阅读更多 ></router-link
     >
   </section>

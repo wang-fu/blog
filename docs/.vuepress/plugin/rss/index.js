@@ -23,7 +23,7 @@ module.exports = (options, context) => {
         : context
 
       // 只包含已发布的博客文章
-      const blogPosts = pages
+      const blogPosts = pages.concat(context.siteConfig.themeConfig.standalonePosts)
         .filter(page => page.frontmatter.blog && page.title)
         .sort((a, b) => {
           const dateA = a.frontmatter.date ? new Date(a.frontmatter.date) : 0

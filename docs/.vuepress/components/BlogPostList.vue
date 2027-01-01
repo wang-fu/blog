@@ -24,7 +24,7 @@ export default {
   computed: {
     filteredList() {
       if (this.pages) {
-        return this.pages
+        return this.pages.concat(this.$site.themeConfig.standalonePosts)
           .filter((item) => {
             const isBlogPost = !!item.frontmatter.blog;
             if (!item.frontmatter.date) {

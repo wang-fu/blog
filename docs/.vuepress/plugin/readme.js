@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 module.exports = (options, ctx) => {
-  const blogList = [];
+  const blogList = [...ctx.siteConfig.themeConfig.standalonePosts];
   const blogTodo = []
   return {
     name: 'set-readme',

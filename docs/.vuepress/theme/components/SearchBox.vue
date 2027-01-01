@@ -60,7 +60,8 @@ export default {
         return
       }
 
-      const { pages, themeConfig } = this.$site
+      const { themeConfig } = this.$site
+      const pages = themeConfig.standalonePosts.concat(this.$site.pages)
       const max = themeConfig.searchMaxSuggestions || 5
       const localePath = this.$localePath
       const matches = item => (
@@ -135,7 +136,9 @@ export default {
       if (!this.showSuggestions) {
         return
       }
-      this.$router.push(this.suggestions[i].path)
+      const page = this.suggestions[i]
+      if (page.standalone) window.location.assign(page.path)
+      else this.$router.push(page.path)
       this.query = ''
       this.focusIndex = 0
     },

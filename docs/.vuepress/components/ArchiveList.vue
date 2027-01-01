@@ -16,7 +16,7 @@ export default {
         filteredList() {
             if (this.pages) {
                 
-                return this.pages.filter(item => {
+                return this.pages.concat(this.$site.themeConfig.standalonePosts).filter(item => {
                     const isBlogPost = !!item.frontmatter.blog
                     const isReadyToPublish = new Date(item.frontmatter.date) <= new Date()
                     // check for locales
@@ -77,7 +77,9 @@ export default {
                 <div class="archive-month">{{month | monthToLongName}}</div>
                 <ul class="archive-list">
                     <li v-for="(item, index) in postsByDate(year, month)" class="archive-list__item">
-                        {{new Date(item.frontmatter.date).getDate()}} - <router-link :to="item.path">{{item.title}}</router-link>
+                        {{new Date(item.frontmatter.date).getDate()}} -
+                        <a v-if="item.standalone" :href="item.path">{{item.title}}</a>
+                        <router-link v-else :to="item.path">{{item.title}}</router-link>
                     </li>
                 </ul>
             </div>

@@ -131,6 +131,7 @@ module.exports = {
     }
   },
   themeConfig: {
+    standalonePosts: require('./standalone-posts'),
     logo: '/logo.png',
     lang: 'zh-CN',
     lastUpdated: '更新时间',

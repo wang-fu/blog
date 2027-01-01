@@ -14,10 +14,10 @@ module.exports = (options, ctx) => {
   return {
     name: 'baidu-seo',
     async generated(pagePaths, pages) {
-      const posts = ctx.pages
+      const posts = ctx.pages.concat(ctx.siteConfig.themeConfig.standalonePosts)
         .filter(item => item.frontmatter.blog)
         .map(item => ({
-          url: SITE + item._permalink,
+          url: SITE + (item._permalink || item.path),
           time: new Date(item.frontmatter.date || 0).getTime() || 0
         }));
 
