@@ -4,7 +4,7 @@
 站点内的 blog 包括中长篇的文章和短篇的随想。
 
 ## 已发布的 blog
-- [手把手教你搭建 Halo 大管家](https://imwangfu.com/halo-steward.html)
+- [私人 AI 助理搭建教程：管理多个 AI Agent，自动跟进企业微信、邮件和待办｜Halo 大管家](https://imwangfu.com/halo-steward.html)
 - [从一个 AI 到数十个 AI，我用 Halo 开发 Halo 的这一年](https://imwangfu.com/2026/12/halo-2026.html)
 - [Halo AI 工作站｜2026 CCF国际AIOps挑战赛冠军](https://imwangfu.com/2026/11/halo-aiops-champion.html)
 - [做了一年开源 AI 工作站，我们开始讨论给 AI「裁员」](https://imwangfu.com/2026/11/halo-one-year.html)
